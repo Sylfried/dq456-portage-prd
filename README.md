@@ -1,5 +1,7 @@
 # Dragon Quest IV, V and VI — unofficial PC port
 
+> **This project is now part of [DQ HUB](https://github.com/Sylfried/dq-hub-prd)**, where it goes on. This repository stays at its last version.
+
 This project plays the **Android versions of Dragon Quest IV, V and VI** on a Windows PC. It runs the original game engine unmodified and replaces the Android display and input layer: the game is shown in a resizable **16:9** window and played with mouse, keyboard or gamepad, with savestates, a history of dialogues and battles, and optional settings.
 
 > **This repository contains no game file.** It is code only. To play, you need **your own copy** of the Android game (its APK files), which the port reads on your computer. Nothing from the game is downloaded, copied or distributed by this project.
